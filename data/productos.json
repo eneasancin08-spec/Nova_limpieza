@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "migrationNote": "Productos de muestra copiados del SQL de configuración anterior; el catálogo de producción no pudo verificarse contra el servicio anterior.",
+  "products": [
+    { "id": "11111111-1111-4111-8111-111111111111", "name": "Multiuso Nova", "image": "https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&w=700&q=85", "imagePath": null, "price": 3500, "description": "Una solución práctica para la limpieza diaria del hogar.", "category": "hogar", "available": true },
+    { "id": "22222222-2222-4222-8222-222222222222", "name": "Detergente Limón", "image": "https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&w=700&q=85", "imagePath": null, "price": 2800, "description": "Limpieza efectiva para tus platos y utensilios.", "category": "superficies", "available": true },
+    { "id": "33333333-3333-4333-8333-333333333333", "name": "Limpiavidrios", "image": "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=700&q=85", "imagePath": null, "price": 3200, "description": "Para ventanas y espejos limpios, claros y sin marcas.", "category": "hogar", "available": true },
+    { "id": "44444444-4444-4444-8444-444444444444", "name": "Desinfectante", "image": "https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=700&q=85", "imagePath": null, "price": 4000, "description": "Frescura y limpieza para los espacios de todos los días.", "category": "superficies", "available": true },
+    { "id": "55555555-5555-4555-8555-555555555555", "name": "Paños de microfibra", "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=700&q=85", "imagePath": null, "price": 2500, "description": "Un básico reutilizable para repasar y dejar todo impecable.", "category": "accesorios", "available": true },
+    { "id": "66666666-6666-4666-8666-666666666666", "name": "Esponjas multiuso", "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=700&q=85", "imagePath": null, "price": 1800, "description": "El complemento ideal para la cocina, el baño y más.", "category": "accesorios", "available": true }
+  ]
+}

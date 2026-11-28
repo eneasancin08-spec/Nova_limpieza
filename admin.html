@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f9fd">
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+  <title>Administración | Nova Limpieza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin-page">
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navegación de administración">
+      <a class="brand" href="index.html" aria-label="Volver a Nova Limpieza"><img class="brand-logo" src="nova-limpieza-logo.png" alt="Nova Limpieza"></a>
+      <a class="btn btn-outline admin-back-link" href="index.html#menu">Volver a la tienda ↗</a>
+    </nav>
+  </header>
+  <main class="container admin-main">
+    <div class="admin-page-heading">
+      <p class="eyebrow"><span></span> NOVA LIMPIEZA</p>
+      <h1>Administración</h1>
+      <p>Actualizá los productos que aparecen en la tienda.</p>
+    </div>
+
+    <section class="admin-login" id="adminLogin" aria-labelledby="loginTitle">
+      <div class="login-lock" aria-hidden="true">🔒</div>
+      <h2 id="loginTitle">Acceso del administrador</h2>
+      <p>Ingresá la contraseña de administrador configurada en Cloudflare.</p>
+      <form id="adminLoginForm">
+        <label for="adminPassword">Contraseña</label>
+        <input id="adminPassword" type="password" autocomplete="current-password" minlength="16" required autofocus>
+        <button class="btn btn-primary" type="submit">Entrar al panel ↗</button>
+        <p class="login-feedback" id="loginFeedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="admin-panel admin-workspace" id="adminWorkspace" aria-labelledby="adminTitle" hidden>
+      <div class="admin-panel-heading">
+        <div><p class="eyebrow"><span></span> PANEL DE ADMINISTRACIÓN</p><h2 id="adminTitle">Gestioná tus productos</h2><p class="admin-hint">Los cambios se guardan en el repositorio y se muestran a todos los visitantes.</p></div>
+        <button class="admin-close" id="adminLogout" type="button" aria-label="Cerrar sesión" title="Cerrar sesión">↪</button>
+      </div>
+      <form class="admin-form" id="productForm">
+        <label for="productName">Nombre del producto</label><input id="productName" name="name" type="text" maxlength="70" placeholder="Ej.: Detergente limón" required>
+        <label for="productPhoto">Foto del producto</label><input id="productPhoto" name="photo" type="file" accept="image/*" required>
+        <div class="photo-preview" id="photoPreview" hidden><img id="photoPreviewImage" alt="Vista previa de la foto"><span>Vista previa</span></div>
+        <label for="productPrice">Precio en pesos</label><input id="productPrice" name="price" type="number" min="0" step="1" inputmode="numeric" placeholder="Ej.: 3500" required>
+        <label for="productDescription">Descripción</label><textarea id="productDescription" name="description" rows="3" maxlength="220" placeholder="Contá brevemente para qué sirve" required></textarea>
+        <label for="productCategory">Categoría</label><select id="productCategory" name="category" required><option value="hogar">Hogar</option><option value="superficies">Superficies</option><option value="accesorios">Accesorios</option></select>
+        <label class="admin-availability" for="productAvailable"><input id="productAvailable" type="checkbox" checked> Disponible en la tienda</label>
+        <button class="btn btn-primary" type="submit">Agregar producto <span>＋</span></button>
+        <button class="btn btn-outline" id="cancelEdit" type="button" hidden>Cancelar edición</button>
+        <p class="admin-feedback" id="adminFeedback" role="status" aria-live="polite"></p>
+      </form>
+      <div class="admin-inventory"><h3>Productos publicados <span id="adminProductCount">0</span></h3><div class="admin-product-list" id="adminProductList"></div></div>
+    </section>
+    <p class="admin-storage-note">El catálogo y las fotos se guardan en GitHub. Iniciá sesión con la contraseña configurada en Cloudflare.</p>
+  </main>
+  <script src="worker-config.js?v=1"></script>
+  <script src="catalog.js?v=3"></script>
+  <script src="admin.js?v=7"></script>
+</body>
+</html>
+
+
+
+

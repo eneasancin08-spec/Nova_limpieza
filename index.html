@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f9fd">
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <meta name="description" content="Nova Limpieza: productos de limpieza para que tu casa y tu negocio brillen cada día.">
+  <title>Nova Limpieza | Todo para un espacio impecable</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <nav class="navbar container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Nova Limpieza, inicio"><img class="brand-logo" src="nova-limpieza-logo.png" alt="Nova Limpieza"></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#inicio">Inicio</a>
+        <a href="#menu">Productos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <a class="cart-button" href="#pedido" aria-label="Ver carrito">Mi pedido <span id="cartCount">0</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> LIMPIEZA QUE SE NOTA</p>
+        <h1>TODO BRILLA.<br><em>TODO NOVA.</em></h1>
+        <p class="hero-text">Encontrá los productos que necesitás para cuidar cada rincón de tu casa o negocio, con calidad y buenos precios.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">Ver productos <span>↗</span></a>
+          <a class="text-link" href="#nosotros">Conocé Nova Limpieza</a>
+        </div>
+        <div class="hero-note"><span class="note-star">✦</span><div><strong>Todo para limpiar</strong><small>Soluciones para cada espacio</small></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-glow"></div>
+        <img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=1000&q=85" alt="Productos de limpieza listos para usar">
+        <div class="floating-label"><strong>FRESCO</strong><span> & RELUCIENTE</span></div>
+        <div class="hero-stamp">MÁS<br><b>LIMPIO</b></div>
+      </div>
+    </section>
+<section class="menu-section section container" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> LO QUE TU ESPACIO NECESITA</p><h2>NUESTROS <em>PRODUCTOS</em></h2></div>
+        <p>Elegí tus esenciales de limpieza y armá tu pedido en unos clics.</p>
+      </div>
+      <div class="filter-row" id="productFilters" role="group" aria-label="Filtrar productos">
+        <button class="filter-btn active" data-filter="all" type="button">Todos</button>
+        <button class="filter-btn" data-filter="hogar" type="button">Hogar</button>
+        <button class="filter-btn" data-filter="superficies" type="button">Superficies</button>
+        <button class="filter-btn" data-filter="accesorios" type="button">Accesorios</button>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="about-section" id="nosotros">
+      <div class="about-inner container">
+        <div class="about-photo map-photo"><iframe src="https://www.google.com/maps?q=-26.777762,-65.1902724&z=17&output=embed" title="Ubicación de Nova Limpieza en Las Talitas" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><a class="photo-caption" href="https://www.google.com/maps/place/Nova+limpieza/@-26.7777572,-65.1928473,17z/data=!3m1!4b1!4m6!3m5!1s0x94225f001a61be91:0xdecf2c3915e38f16!8m2!3d-26.777762!4d-65.1902724!16s%2Fg%2F11ypt1nfn3?entry=ttu&amp;g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">VISITANOS EN LAS TALITAS ↗</a></div>
+        <div class="about-copy"><p class="eyebrow"><span></span> NUESTRA ESENCIA</p><h2>TU DISTRIBUIDOR<br><em>DE CONFIANZA</em></h2><p>somos distribuidores de productos de limpieza de calidad superior. Estamos ubicados en Las Talitas y te llevamos tus pedido a la puerta de tu casa</p><a class="btn btn-outline" href="#contacto">Contactanos <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="order-section section container" id="pedido">
+      <div class="section-heading"><div><p class="eyebrow"><span></span> TU PEDIDO</p><h2>ARMÁ TU <em>SELECCIÓN</em></h2></div><p>Sumá tus productos favoritos y revisá el total estimado.</p></div>
+      <div class="order-panel">
+        <div class="order-list"><h3>Tu selección</h3><div id="cartItems" class="cart-items"><p class="empty-cart">Todavía no agregaste productos. ¡Elegí tus favoritos!</p></div></div>
+        <div class="order-total"><span>Total estimado</span><strong id="cartTotal">$0</strong><button class="btn btn-primary" id="checkoutBtn" aria-label="Continuar pedido por WhatsApp">Pedir por WhatsApp ↗</button><small>Importes de muestra; consultá por precios y disponibilidad.</small></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <div class="container contact-inner">
+        <div><p class="eyebrow"><span></span> ESTAMOS PARA AYUDARTE</p><h2>¿QUÉ NECESITÁS<br><em>LIMPIAR?</em></h2><p>Escribinos para consultar productos, precios y disponibilidad.</p></div>
+        <div class="contact-card"><span class="contact-icon">✦</span><h3>Hablemos</h3><p>Escribinos por WhatsApp para consultar sobre productos y promociones.</p><button class="btn btn-primary contact-whatsapp" id="contactWhatsAppBtn" type="button">Consultar por WhatsApp ↗</button></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" id="footerBrand" href="#inicio" aria-label="Nova Limpieza, inicio"><img class="brand-logo" src="nova-limpieza-logo.png" alt="Nova Limpieza"></a><a class="admin-access-link" id="adminAccessLink" href="admin.html" hidden>Acceso al panel de administración</a><p>Tu espacio, siempre impecable. © 2026 Nova Limpieza.</p><a href="#inicio">Volver arriba ↑</a></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="worker-config.js?v=1"></script>
+  <script src="catalog.js?v=3"></script>
+  <script src="script.js?v=5"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

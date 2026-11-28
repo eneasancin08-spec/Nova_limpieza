@@ -1,0 +1,20 @@
+name = "nova-limpieza-api"
+main = "src/index.js"
+compatibility_date = "2026-11-27"
+
+[secrets]
+required = ["GITHUB_TOKEN", "ADMIN_PASSWORD", "SESSION_SECRET"]
+
+[vars]
+GITHUB_OWNER = "TU_USUARIO_O_ORGANIZACION"
+GITHUB_REPO = "TU_REPOSITORIO"
+GITHUB_BRANCH = "main"
+PUBLIC_ORIGIN = "https://TU_USUARIO_O_ORGANIZACION.github.io"
+
+[[ratelimits]]
+name = "LOGIN_RATE_LIMIT"
+namespace_id = "603419"
+
+  [ratelimits.simple]
+  limit = 5
+  period = 60
